@@ -4,7 +4,7 @@ Tijdens het bouwen heb ik technieken gebruikt die wij geleerd hebben de afgelope
 
 Hierbij een aantal code voorbeelden:
 
-```js
+ ```js
 let products = document.querySelector(".products");
 let popUpContainer = document.querySelector(".pop-up-container");
 
